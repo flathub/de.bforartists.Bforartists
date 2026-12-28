@@ -83,8 +83,8 @@ modules:
     # sha256sum <bforartists tar archive>
     sources:
       - type: archive
-        url: https://github.com/Bforartists/Bforartists/releases/download/v5.2.3/Bforartists-5.2.3-Linux.tar.xz
-        sha256: 8d90a97e9636360ae1b19ab85b612666404b514d53dbb508b899b95497e87fe6
+        url: https://github.com/Bforartists/Bforartists/releases/download/v5.3.1/Bforartists-5.3.1-Linux.tar.xz
+        sha256: b52373a6d4f1aa46993f8f0280edf416c3fef1bc1cbd46a226194fe9b938edbd
         strip-components: 0
 
         # This is to verify that the URL indeed 
